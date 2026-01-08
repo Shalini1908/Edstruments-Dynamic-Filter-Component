@@ -1,0 +1,43 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f7f7f7;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.filter-panel {
+  margin-bottom: 16px;
+}
+
+.filter-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.filter-row select,
+.filter-row input {
+  padding: 6px;
+}
+
+button {
+  padding: 10px 10px;
+  cursor: pointer;
+  background: rgb(133, 172, 255);
+  border: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: rgb(133, 172, 255);
+}
